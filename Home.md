@@ -8,7 +8,7 @@ Result:
 Tags:
 
 * `NFC_CRASH`: nfc service constantly crash, settings panel no responding when switching 
-* `NFC_PATCH`: need manually overwritten `/system/phh/libnfc-nci-oreo.zip`
+* `NFC_PATCH`: need manually overwritten `/system/phh/libnfc-nci-oreo.zip`, see [contrib/README.md](https://github.com/a3sf6f/sharp_s2_treble_vendor_image/tree/adapt_for_aosp90/contrib)
 * `CAMERA_OC`: no problems when taking shots/videos with OpenCamera app
 
 Partitions: all other partitions except for `/system`, `/vendor`, `/boot`
