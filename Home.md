@@ -1,12 +1,23 @@
 ## Compatibility
 
-`Result`:
+Result:
 
-* :+1:  means it can successfully go into launcher, and has *wifi*, *fingerprint*
+* 👍: means it can successfully go into launcher, and has *wifi*, *fingerprint*, *bluetooth*, *nfc*, *mobile*
+* 🤒: means it can successfully go into launcher, but some of the above components not work. 
 
-`Partitions`: all other partitions except for `/system`, `/vendor`, `/boot`
+Tags:
 
-| Result | System | Vendor | Kernel | Partitions | WHAT NOT WORK |
-| :----: | :----- | :----- | :----- | :--------- | :------------ | 
-| :+1: | [AOSP9 v110](https://github.com/phhusson/treble_experimentations/releases/tag/v110) | `593edf8` | `SS2/2080WW` | `SS2/135F` | not verified yet |
-| :+1: | [AOSP9 v110](https://github.com/phhusson/treble_experimentations/releases/tag/v110) | `593edf8` | `SS2/2080WW` | `SS2/2080WW` | not verified yet |
+* `NFC_CRASH`: nfc service constantly crash, settings panel no responding when switching 
+* `NFC_PATCH`: need manually overwritten `/system/phh/libnfc-nci-oreo.zip`
+* `CAMERA_OC`: no problems when taking shots/videos with OpenCamera app
+
+Partitions: all other partitions except for `/system`, `/vendor`, `/boot`
+
+----
+
+
+| Result | System | Vendor | Kernel | Partitions | TAGS |
+| :----: | :----- | :----- | :----- | :--------- | :--- |
+| 🤒 | [AOSP9 v110](https://github.com/phhusson/treble_experimentations/releases/tag/v110) | `593edf8` | `SS2/2080WW` | `SS2/135F` | `NFC_CRASH` |
+| 🤒 | [AOSP9 v110](https://github.com/phhusson/treble_experimentations/releases/tag/v110) | `593edf8` | `SS2/2080WW` | `SS2/2080WW` | `NFC_CRASH`|
+| :+1: | [AOSP9 v110](https://github.com/phhusson/treble_experimentations/releases/tag/v110) | `593edf8` | `SS2/2080WW` | `SS2/2080WW` | `NFC_PATCH` `CAMERA_OC` |
