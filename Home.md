@@ -9,7 +9,7 @@ Tags:
 
 * `NO_LED`: no LED indicator support, remember to turn off both **notification** and **charge** lights in the _preferences settings_ to prevent the "_LightsService not supported...._" message spam your kernel.
 * `NFC_CRASH`: nfc service constantly crash, settings panel no responding when switching 
-* `NFC_PATCH`: need manually overwritten `/system/phh/libnfc-nci-oreo.zip`, see [contrib/README.md](https://github.com/a3sf6f/sharp_s2_treble_vendor_image/tree/adapt_for_aosp90/contrib)
+* `NFC_PATCH`: need manually overwritten `/system/phh/libnfc-nci-oreo.zip`, see [contrib/README.md](https://github.com/a3sf6f/sharp_s2_treble_vendor_image/tree/adapt_for_aosp90/contrib), or use [the script](https://github.com/a3sf6f/sharp_s2_scripts/blob/master/install_libnfc_nci_conf.sh).
 * `CAMERA_OC`: no problems when taking shots/videos with OpenCamera app
 
 Partitions: all other partitions except for `/system`, `/vendor`, `/boot`
