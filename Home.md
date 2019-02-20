@@ -7,10 +7,11 @@ Result:
 
 Tags:
 
-* `NO_LED`: no LED indicator support, remember to turn off both **notification** and **charge** lights in the _preferences settings_ to prevent the "_LightsService not supported...._" message spam your kernel.
+* `NO_LED`: no LED indicator
 * `NFC_CRASH`: nfc service constantly crash, settings panel no responding when switching 
 * `NFC_PATCH`: need manually overwritten `/system/phh/libnfc-nci-oreo.zip`, see [contrib/README.md](https://github.com/a3sf6f/sharp_s2_treble_vendor_image/tree/adapt_for_aosp90/contrib), or use [the script](https://github.com/a3sf6f/sharp_s2_scripts/blob/master/install_libnfc_nci_conf.sh).
 * `CAMERA_OC`: no problems when taking shots/videos with OpenCamera app
+* `APTX`: verified APTX works
 
 Partitions: all other partitions except for `/system`, `/vendor`, `/boot`
 
@@ -22,7 +23,7 @@ Partitions: all other partitions except for `/system`, `/vendor`, `/boot`
 | 🤒 | [AOSP9 v110](https://github.com/phhusson/treble_experimentations/releases/tag/v110) | `593edf8` | `SS2/2080WW` | `SS2/135F` | `NFC_CRASH` `NO_LED` |
 | 🤒 | [AOSP9 v110](https://github.com/phhusson/treble_experimentations/releases/tag/v110) | `593edf8` | `SS2/2080WW` | `SS2/2080WW` | `NFC_CRASH` `NO_LED` |
 | :+1: | [AOSP9 v110](https://github.com/phhusson/treble_experimentations/releases/tag/v110) | `593edf8` | `SS2/2080WW` | `SS2/2080WW` | `NFC_PATCH` `CAMERA_OC` `NO_LED` |
-| :+1: | [PE@190124](https://forum.xda-developers.com/nokia-7-plus/development/9-0-pixelexperience-p-unofficial-t3885225) | [202ebf9](https://github.com/a3sf6f/sharp_s2_treble_vendor_image/releases/tag/1.1) | `SS2/2080WW` | `SS2/2080WW` | `NFC_PATCH` `CAMERA_OC` `NO_LED` |
+| :+1: | [PE@190124](https://forum.xda-developers.com/nokia-7-plus/development/9-0-pixelexperience-p-unofficial-t3885225) | [202ebf9](https://github.com/a3sf6f/sharp_s2_treble_vendor_image/releases/tag/1.1) | `SS2/2080WW` | `SS2/2080WW` | `NFC_PATCH` `CAMERA_OC` `NO_LED` `APTX` |
 
 ----
 
