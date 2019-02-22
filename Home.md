@@ -9,7 +9,7 @@ Tags:
 
 * `NO_LED`: no LED indicator
 * `NFC_CRASH`: nfc service constantly crash, settings panel no responding when switching 
-* `NFC_PATCH`: need manually overwritten `/system/phh/libnfc-nci-oreo.zip`, see [contrib/README.md](https://github.com/a3sf6f/sharp_s2_treble_vendor_image/tree/adapt_for_aosp90/contrib), or use [the script](https://github.com/a3sf6f/sharp_s2_scripts/blob/master/install_libnfc_nci_conf.sh). **Since [f4f6d0](https://github.com/a3sf6f/sharp_s2_treble_vendor_image/tree/f4f6d0c11ce9d7a59f9e3e9bda14930b4854dc2c), the patch has been integrated into vendor tree, you don't have to patch it manually**
+* `NFC_PATCH`: need manually overwritten `/system/phh/libnfc-nci-oreo.zip`, see [contrib/README.md](https://github.com/a3sf6f/sharp_s2_treble_vendor_image/tree/adapt_for_aosp90/contrib), or use [the script](https://github.com/a3sf6f/sharp_s2_scripts/blob/master/install_libnfc_nci_conf.sh). **Since [f4f6d0](https://github.com/a3sf6f/sharp_s2_treble_vendor_image/commit/f4f6d0c11ce9d7a59f9e3e9bda14930b4854dc2c), the patch has been integrated into vendor tree, you don't have to patch it manually**
 * `CAMERA_OC`: no problems when taking shots/videos with OpenCamera app
 * `APTX`: verified APTX works
 
@@ -24,7 +24,7 @@ Partitions: all other partitions except for `/system`, `/vendor`, `/boot`
 | 🤒 | [AOSP9 v110](https://github.com/phhusson/treble_experimentations/releases/tag/v110) | `593edf8` | `SS2/2080WW` | `SS2/2080WW` | `NFC_CRASH` `NO_LED` |
 | :+1: | [AOSP9 v110](https://github.com/phhusson/treble_experimentations/releases/tag/v110) | `593edf8` | `SS2/2080WW` | `SS2/2080WW` | `NFC_PATCH` `CAMERA_OC` `NO_LED` |
 | :+1: | [PE@190124](https://forum.xda-developers.com/nokia-7-plus/development/9-0-pixelexperience-p-unofficial-t3885225) | [202ebf9](https://github.com/a3sf6f/sharp_s2_treble_vendor_image/releases/tag/1.1) | `SS2/2080WW` | `SS2/2080WW` | `NFC_PATCH` `CAMERA_OC` `NO_LED` `APTX` |
-| :+1: | [PE@190213](https://forum.xda-developers.com/nokia-7-plus/development/9-0-pixelexperience-p-unofficial-t3885225) | [19176c7](https://github.com/a3sf6f/sharp_s2_treble_vendor_image/tree/19176c785fa29abd1a90552a609783b60d9b5fe8) | `SS2/2080WW` | `SS2/2080WW` | `CAMERA_OC` `NO_LED` `APTX` |
+| :+1: | [PE@190213](https://forum.xda-developers.com/nokia-7-plus/development/9-0-pixelexperience-p-unofficial-t3885225) | [19176c7](https://github.com/a3sf6f/sharp_s2_treble_vendor_image/commit/19176c785fa29abd1a90552a609783b60d9b5fe8) | `SS2/2080WW` | `SS2/2080WW` | `CAMERA_OC` `NO_LED` `APTX` |
 
 ----
 
