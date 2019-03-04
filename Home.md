@@ -63,7 +63,11 @@ For **Tolyan's 1.4a** (`MGC_6.1.021_BSG_Arnova-based_v.1.4a_TlnNeun.apk`):
 
 * [Stock 8.0](https://github.com/a3sf6f/sharp_s2_system_image/releases/tag/1.0) + [0.9/STOCK](https://github.com/a3sf6f/sharp_s2_treble_vendor_image/releases/tag/0.9%2FSTOCK): _HDR+_ works, _NightSight_ works, response more quickly, support notch overlay (UI won't be shielded) 
 
+## Google Camera with Android 9.0 PIE
 
+As of writing, _GCAM_ (**Tolyan's 1.4a**) in 9.0 PIE would simply crash. And from the error message I afraid that the current stock-based vendor image (comes with _VNDK 26_) may not be able to run **GCam** in 9.0 PIE.
+
+It may require upgrade to newer VNDK, e.g. _VNDK 27_ from Nokia 6.1 or _VNDK 28_ from Nokia 7.1 plus, and even possibly a newer kernel to have it work.
 
 ## Work with NOKIA PixelExperience P
 
@@ -79,4 +83,4 @@ For **Tolyan's 1.4a** (`MGC_6.1.021_BSG_Arnova-based_v.1.4a_TlnNeun.apk`):
 
 Currently everything works well. It could be daily driven.
 
-For GCAM 6.x port, it may need to set SELinux to permissive mode (which can be update in the `boot.img`, but not suggest to for a daily-use phone). I tried just a short period and found out it may need new polices to run without problems, not very sure.
+~~For GCAM 6.x port, it may need to set SELinux to permissive mode (which can be update in the `boot.img`, but not suggest to for a daily-use phone). I tried just a short period and found out it may need new polices to run without problems, not very sure.~~
