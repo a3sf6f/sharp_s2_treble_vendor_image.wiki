@@ -27,12 +27,30 @@ Partitions: all other partitions except for `/system`, `/vendor`, `/boot`
 | :+1: | [PE@190213](https://forum.xda-developers.com/nokia-7-plus/development/9-0-pixelexperience-p-unofficial-t3885225) | [19176c7](https://github.com/a3sf6f/sharp_s2_treble_vendor_image/commit/19176c785fa29abd1a90552a609783b60d9b5fe8) | `SS2/2080WW` | `SS2/2080WW` | `CAMERA_OC` `NO_LED` `APTX` |
 | :+1: | [AOSP81 v28](https://github.com/phhusson/treble_experimentations/releases/tag/v28) | [2.0/OREO](https://github.com/a3sf6f/sharp_s2_treble_vendor_image/releases/tag/2.0%2FOREO) | `SS2/2080WW` | `SS2/2080WW` | `CAMERA_GCAM` `CAMERA_OC` `NO_LED` `APTX` |
 
-----
+## Branches
 
-As of 2019-03-04, I'm sticking on phh's AOSP 8.1 with the `vendor.img` from [2.0/OREO](https://github.com/a3sf6f/sharp_s2_treble_vendor_image/releases/tag/2.0%2FOREO) for the **GCAM port** that it can simply work without pains. 
+* Branch `adapt_for_stock80` is specifically to operate with stock 8.0 system image that contains some minor fixes.
 
+* Branch `master` is the vendor base for the latest version of AOSP GSI.
+* Branch `adapt_for_aosp90` is based on `master` with 9.0-specific patches and `precompiled_sepolicy.cil`*.
+* Branch `adapt_for_aosp81` is based on `master` with 8.1-specific patches and `precompiled_sepolicy.cil`.
 
-----
+#### Help test
+
+Note that till 2019-03-04, `master` has yet been merged into `adapt_for_aosp90` because I have no time to test it. For whom want to help the test, should do the following:
+
+1. `git checkout adapt_for_aosp90`
+2. `git merge master`
+3. `cd vendor/etc/selinux`
+4. `secilc -M true -G -o precompiled_sepolicy -c 30 ~/phh90/plat_sepolicy.cil ~/phh90/26.0.cil nonplat_sepolicy.cil` (files can be found from phh AOSP 9.0 system image)
+5. try to resolve some duplicate attributes in `nonplat_sepolicy.cil`
+6. `git add .; git commit -m "Update binary policy"`
+
+## Google Camera
+
+As of 2019-03-04, I'm sticking on phh's AOSP 8.1 with the `vendor.img` from [2.0/OREO](https://github.com/a3sf6f/sharp_s2_treble_vendor_image/releases/tag/2.0%2FOREO) for the **GCAM port** that it can simply work without pains.
+
+I tested with **Tolyan's 1.4a** (`MGC_6.1.021_BSG_Arnova-based_v.1.4a_TlnNeun.apk`), both the _HDR+_ and _NightSight_ works as well as in stock 8.0. However _NightSight_ is still unstable some times.
 
 ## Work with NOKIA PixelExperience P
 
