@@ -12,6 +12,7 @@ Tags:
 * `CAMERA_OC`: no problems when taking shots/videos with OpenCamera app
 * `CAMERA_GCAM`: gcam 6.1 port HDR+ & NightSight works
 * `APTX`: verified APTX works
+* `AAC`: verified A2DP AAC works
 
 Partitions: all other partitions except for `/system`, `/vendor`, `/boot`
 
@@ -26,6 +27,7 @@ Partitions: all other partitions except for `/system`, `/vendor`, `/boot`
 | :+1: | [AOSP9 v110](https://github.com/phhusson/treble_experimentations/releases/tag/v110) | [6f218b9](https://github.com/a3sf6f/sharp_s2_treble_vendor_image/commit/6f218b9ac0bdff85be0e932f9433d7c2b40f28a2) | `SS2/2080WW` | `SS2/2080WW` | `CAMERA_OC` `NO_LED` `APTX` |
 | :+1: | [PE@190213](https://forum.xda-developers.com/nokia-7-plus/development/9-0-pixelexperience-p-unofficial-t3885225) | [19176c7](https://github.com/a3sf6f/sharp_s2_treble_vendor_image/commit/19176c785fa29abd1a90552a609783b60d9b5fe8) | `SS2/2080WW` | `SS2/2080WW` | `CAMERA_OC` `NO_LED` `APTX` |
 | :+1: | [AOSP81 v28](https://github.com/phhusson/treble_experimentations/releases/tag/v28) | [2.0/OREO](https://github.com/a3sf6f/sharp_s2_treble_vendor_image/releases/tag/2.0%2FOREO) | `SS2/2080WW` | `SS2/2080WW` | `CAMERA_GCAM` `CAMERA_OC` `NO_LED` `APTX` |
+| :+1: | [Stock 8.0](https://github.com/a3sf6f/sharp_s2_system_image/releases/tag/1.0) | [0.9/STOCK](https://github.com/a3sf6f/sharp_s2_treble_vendor_image/releases/tag/0.9%2FSTOCK) | `SS2/2080WW` | `SS2/2080WW` |  `CAMERA_GCAM` `CAMERA_OC` `AAC` |
 
 ## Branches
 
@@ -50,7 +52,13 @@ Note that till 2019-03-04, `master` has yet been merged into `adapt_for_aosp90` 
 
 As of 2019-03-04, I'm sticking on phh's AOSP 8.1 with the `vendor.img` from [2.0/OREO](https://github.com/a3sf6f/sharp_s2_treble_vendor_image/releases/tag/2.0%2FOREO) for the **GCAM port** that it can simply work without pains.
 
-I tested with **Tolyan's 1.4a** (`MGC_6.1.021_BSG_Arnova-based_v.1.4a_TlnNeun.apk`), both the _HDR+_ and _NightSight_ works as well as in stock 8.0. However _NightSight_ is still unstable some times.
+For **Tolyan's 1.4a** (`MGC_6.1.021_BSG_Arnova-based_v.1.4a_TlnNeun.apk`):
+
+* AOSP 8.1 + [2.0/OREO](https://github.com/a3sf6f/sharp_s2_treble_vendor_image/releases/tag/2.0%2FOREO): _HDR+_ works, _NightSight_ works but not stable, doesn't support notch overlay.
+
+* [Stock 8.0](https://github.com/a3sf6f/sharp_s2_system_image/releases/tag/1.0) + [0.9/STOCK](https://github.com/a3sf6f/sharp_s2_treble_vendor_image/releases/tag/0.9%2FSTOCK): _HDR+_ works, _NightSight_ works, response more quickly, support notch overlay (UI won't be shielded) 
+
+
 
 ## Work with NOKIA PixelExperience P
 
