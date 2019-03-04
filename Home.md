@@ -63,7 +63,7 @@ For **Tolyan's 1.4a** (`MGC_6.1.021_BSG_Arnova-based_v.1.4a_TlnNeun.apk`):
 
 * [Stock 8.0](https://github.com/a3sf6f/sharp_s2_system_image/releases/tag/1.0) + [0.9/STOCK](https://github.com/a3sf6f/sharp_s2_treble_vendor_image/releases/tag/0.9%2FSTOCK): _HDR+_ works, _NightSight_ works, response more quickly, support notch overlay (UI won't be shielded) 
 
-## Google Camera with Android 9.0 PIE
+## Google Camera & Android 9.0 PIE
 
 As of writing, _GCAM_ (**Tolyan's 1.4a**) in 9.0 PIE would simply crash. And from the error message I afraid that the current stock-based vendor image (comes with _VNDK 26_) may not be able to run **GCam** in 9.0 PIE.
 
