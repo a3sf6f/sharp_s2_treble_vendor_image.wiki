@@ -9,8 +9,8 @@ Tags:
 
 * `NO_LED`: no LED indicator
 * `NFC_CRASH`: nfc service constantly crash, settings panel no responding when switching 
-* `NFC_PATCH`: need manually overwritten `/system/phh/libnfc-nci-oreo.zip`, see [contrib/README.md](https://github.com/a3sf6f/sharp_s2_treble_vendor_image/tree/adapt_for_aosp90/contrib), or use [the script](https://github.com/a3sf6f/sharp_s2_scripts/blob/master/install_libnfc_nci_conf.sh). **Since [f4f6d0](https://github.com/a3sf6f/sharp_s2_treble_vendor_image/commit/f4f6d0c11ce9d7a59f9e3e9bda14930b4854dc2c), the patch has been integrated into vendor tree, you don't have to patch it manually**
 * `CAMERA_OC`: no problems when taking shots/videos with OpenCamera app
+* `CAMERA_GCAM`: gcam 6.1 port HDR+ & NightSight works
 * `APTX`: verified APTX works
 
 Partitions: all other partitions except for `/system`, `/vendor`, `/boot`
@@ -25,12 +25,18 @@ Partitions: all other partitions except for `/system`, `/vendor`, `/boot`
 | :+1: | [AOSP81 v28](https://github.com/phhusson/treble_experimentations/releases/tag/v28) | [86f872b](https://github.com/a3sf6f/sharp_s2_treble_vendor_image/commit/86f872bc95dfd51910ef8aa7f840e857bacff17b) | `SS2/2080WW` | `SS2/2080WW` | `CAMERA_OC` `NO_LED` `APTX` |
 | :+1: | [AOSP9 v110](https://github.com/phhusson/treble_experimentations/releases/tag/v110) | [6f218b9](https://github.com/a3sf6f/sharp_s2_treble_vendor_image/commit/6f218b9ac0bdff85be0e932f9433d7c2b40f28a2) | `SS2/2080WW` | `SS2/2080WW` | `CAMERA_OC` `NO_LED` `APTX` |
 | :+1: | [PE@190213](https://forum.xda-developers.com/nokia-7-plus/development/9-0-pixelexperience-p-unofficial-t3885225) | [19176c7](https://github.com/a3sf6f/sharp_s2_treble_vendor_image/commit/19176c785fa29abd1a90552a609783b60d9b5fe8) | `SS2/2080WW` | `SS2/2080WW` | `CAMERA_OC` `NO_LED` `APTX` |
+| :+1: | [AOSP81 v28](https://github.com/phhusson/treble_experimentations/releases/tag/v28) | [2.0/OREO](https://github.com/a3sf6f/sharp_s2_treble_vendor_image/releases/tag/2.0%2FOREO) | `SS2/2080WW` | `SS2/2080WW` | `CAMERA_GCAM` `CAMERA_OC` `NO_LED` `APTX` |
+
+----
+
+As of 2019-03-04, I'm sticking on phh's AOSP 8.1 with the `vendor.img` from [2.0/OREO](https://github.com/a3sf6f/sharp_s2_treble_vendor_image/releases/tag/2.0%2FOREO) for the **GCAM port** that it can simply work without pains. 
+
 
 ----
 
 ## Work with NOKIA PixelExperience P
 
-As of the writing, I suggest to work with [unofficial NOKIA PixelExperience P](https://forum.xda-developers.com/nokia-7-plus/development/9-0-pixelexperience-p-unofficial-t3885225) **system image**, as it is made for Nokia 7 Plus, which was cooked by the product team the same as as our SHARP AQOUS S2. Means that the software architecture and layout are nearly the same. Our **vendor image** can thus work more seamless without minor annoying issues.
+~~As of the writing, I suggest~~ to work with [unofficial NOKIA PixelExperience P](https://forum.xda-developers.com/nokia-7-plus/development/9-0-pixelexperience-p-unofficial-t3885225) **system image**, as it is made for Nokia 7 Plus, which was cooked by the product team the same as as our SHARP AQOUS S2. Means that the software architecture and layout are nearly the same. Our **vendor image** can thus work more seamless without minor annoying issues.
 
 ### Steps
 
