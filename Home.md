@@ -29,6 +29,11 @@ Partitions: all other partitions except for `/system`, `/vendor`, `/boot`
 | :+1: | [AOSP81 v28](https://github.com/phhusson/treble_experimentations/releases/tag/v28) | [2.0/OREO](https://github.com/a3sf6f/sharp_s2_treble_vendor_image/releases/tag/2.0%2FOREO) | `SS2/2080WW` | `SS2/2080WW` | `CAMERA_GCAM` `CAMERA_OC` `NO_LED` `APTX` |
 | :+1: | [Stock 8.0](https://github.com/a3sf6f/sharp_s2_system_image/releases/tag/1.0) | [0.9/STOCK](https://github.com/a3sf6f/sharp_s2_treble_vendor_image/releases/tag/0.9%2FSTOCK) | `SS2/2080WW` | `SS2/2080WW` |  `CAMERA_GCAM` `CAMERA_OC` `AAC` |
 
+* For smooth _Google Camera_, stick on stock 8.0.
+* For **A2DP aptX** and _Google Camera_ (kind of unstable), stick on AOSP 8.1.
+
+----
+
 ## Branches
 
 * Branch `adapt_for_stock80` is specifically to operate with stock 8.0 system image that contains some minor fixes.
